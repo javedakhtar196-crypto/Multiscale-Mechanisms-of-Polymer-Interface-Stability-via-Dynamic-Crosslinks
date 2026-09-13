@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data or software, please cite it as below."
+authors:
+  - family-names: "Akhtar"
+    given-names: "Javed"
+    orcid: "https://orcid.org/0000-0002-4989-440X"
+title: "Optimized DFT Structures for Molecular Origins of Dynamic Covalent Bonds in Polymer"
+version: 1.0.0
+date-released: 2026-09-13
+url: "https://github.com/javedakhtar196-crypto/your-repo-name"
